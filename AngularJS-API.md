@@ -21,4 +21,4 @@ Creates texty editor and adds each applier, that has been added to the service. 
 Bindings:
 
 * texty: The texty object. You can find functions and properties at the [API](api).
-* html: The initial html text.
+* html: The html text in the editor.
