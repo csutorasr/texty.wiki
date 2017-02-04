@@ -4,4 +4,6 @@
 
 ### [Examples](examples)
 
+### [Build](build)
+
 ### [Known issues](known-issues)
