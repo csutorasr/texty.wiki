@@ -1,3 +1,7 @@
+# HOW-TO
+
+First in a run block add the appliers to the service, then use texty directive.
+
 # Services:
 
 ## `textySvc`
