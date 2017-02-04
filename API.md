@@ -1,3 +1,5 @@
+### If you would like to get to know to the angularjs adapter, [come here](angularjs-api).
+
 # API
 
 Main object is called texty. It has one `init` function that creates new Texty prototype and one object of functions called `utils`.
