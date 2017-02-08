@@ -98,11 +98,11 @@ Sets the tag name of the block node. `tagName` must be uppercase and `texty.util
 
 #### `increaseIndent()`
 
-Increases indent on block node by increasing margin-left by 40px.
+Increases indent on block node by increasing text-indent by 20px.
 
 #### `decreaseIndent()`
 
-Decreases indent on block node by decreasing margin-left by 40px.
+Decreases indent on block node by decreasing text-indent by 20px.
 
 #### `setAlign(type)`
 
